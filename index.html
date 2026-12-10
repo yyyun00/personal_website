@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joyce Chen | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=DM+Sans:wght@400;600;700&family=Caveat:wght@700&display=swap"
+    />
+
+    <!-- reference: https://dev.to/quicksilversel/create-a-darklight-mode-toggle-using-javascript-localstorage-55fd -->
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="site-name">Joyce Chen</a>
+
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☀</span> Dark mode
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="hero-greeting">
+              Hi, I'm <span class="highlight">Joyce Chen</span>
+            </p>
+            <h1>
+              Connect people with technology, build products that work for
+              everyone.
+            </h1>
+            <p class="hero-intro">
+              I'm a Master of Science student at the University of Michigan
+              School of Information. With experience in UX research, product
+              management, and front-end engineering. I turn user insights into
+              accessible, data-informed products.
+            </p>
+            <a href="projects.html" class="button">Explore my work</a>
+          </div>
+
+          <!-- reference: https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Basic_shapes -->
+          <!-- reference: https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Paths -->
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 320 320" class="cloud" focusable="false">
+              <g class="sparkle sparkle-1">
+                <path
+                  d="M50 80 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 z"
+                  fill="#f6c453"
+                />
+              </g>
+              <g class="sparkle sparkle-2">
+                <path
+                  d="M300 230 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4 z"
+                  fill="#f49bb4"
+                />
+              </g>
+              <g class="sparkle sparkle-3">
+                <circle cx="60" cy="255" r="6" fill="#b6d7a8" />
+              </g>
+              <g class="sun">
+                <circle cx="235" cy="105" r="42" fill="#f6c453" opacity="0.6" />
+                <circle
+                  cx="235"
+                  cy="105"
+                  r="54"
+                  fill="none"
+                  stroke="#f6c453"
+                  stroke-width="6"
+                  stroke-dasharray="10 14"
+                  stroke-linecap="round"
+                  opacity="0.6"
+                />
+              </g>
+              <g fill="#bcd7f2">
+                <circle cx="100" cy="185" r="52" />
+                <circle cx="160" cy="150" r="62" />
+                <circle cx="220" cy="195" r="45" />
+                <rect x="70" y="180" width="230" height="62" rx="32" />
+              </g>
+              <circle class="eye" cx="138" cy="160" r="7" fill="#1b2238" />
+              <circle class="eye" cx="184" cy="160" r="7" fill="#1b2238" />
+              <circle cx="140" cy="157" r="2.2" fill="#fff" />
+              <circle cx="186" cy="157" r="2.2" fill="#fff" />
+              <ellipse
+                cx="120"
+                cy="180"
+                rx="11"
+                ry="7"
+                fill="#f47c95"
+                opacity="0.6"
+              />
+              <ellipse
+                cx="202"
+                cy="180"
+                rx="11"
+                ry="7"
+                fill="#f47c95"
+                opacity="0.6"
+              />
+              <path
+                d="M149 190 Q161 210 173 190"
+                stroke="#1b2238"
+                stroke-width="5"
+                fill="none"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured projects</h2>
+        <div class="project-grid">
+          <article class="project-card" data-category="Accessibility">
+            <img
+              src="images/pic1.png"
+              alt="accessibility project"
+              class="project-card-image"
+            />
+            <div class="project-card-body">
+              <p class="tag">Accessibility</p>
+              <h3 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >Accessibility Project</a
+                >
+              </h3>
+              <p>
+                Accessibility project Accessibility project Accessibility
+                project
+              </p>
+            </div>
+          </article>
+          <article class="project-card" data-category="UX Research">
+            <img
+              src="images/pic2.png"
+              alt="UX project"
+              class="project-card-image"
+            />
+            <div class="project-card-body">
+              <p class="tag">UX Research</p>
+              <h3 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >UX Research Project</a
+                >
+              </h3>
+              <p>UX research project UX research project UX research project</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="Data Analytics">
+            <img
+              src="images/pic3.png"
+              alt="data analytics project"
+              class="project-card-image"
+            />
+            <div class="project-card-body">
+              <p class="tag">Data Analytics</p>
+              <h3 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >Data Analytics Project</a
+                >
+              </h3>
+              <p>
+                Data analytics project Data analytics project Data analytics
+                project
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Joyce Chen</p>
+        <ul class="footer-links">
+          <li><a href="mailto:tzyun@umich.edu">Email</a></li>
+          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          <li><a href="https://github.com/">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <div class="cursor" aria-hidden="true">
+      <img class="cursor-shape" src="images/star.svg" alt="" />
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

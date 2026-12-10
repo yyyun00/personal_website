@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Joyce Chen</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=DM+Sans:wght@400;600;700&family=Caveat:wght@700&display=swap"
+    />
+
+    <!-- reference: https://dev.to/quicksilversel/create-a-darklight-mode-toggle-using-javascript-localstorage-55fd -->
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="site-name">Joyce Chen</a>
+
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☀</span> Dark mode
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="container section about">
+        <h1>About me</h1>
+        <div class="about-grid">
+          <img
+            src="images/placeholder-portrait.svg"
+            alt="Portrait of Joyce Chen"
+            class="about-photo"
+          />
+          <div>
+            <p>
+              I'm Joyce, a Master of Science student at the University of
+              Michigan School of Information.
+            </p>
+            <h2>Skills</h2>
+            <ul class="skill-list">
+              <li>User Interviews</li>
+              <li>Usability Testing</li>
+              <li>Accessibility Testing</li>
+              <li>Figma</li>
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Python &amp; SQL</li>
+              <li>SPSS</li>
+              <li>Tableau</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Joyce Chen</p>
+        <ul class="footer-links">
+          <li><a href="mailto:tzyun@umich.edu">Email</a></li>
+          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          <li><a href="https://github.com/">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <div class="cursor" aria-hidden="true">
+      <img class="cursor-shape" src="images/star.svg" alt="" />
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

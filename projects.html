@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Joyce Chen</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=DM+Sans:wght@400;600;700&family=Caveat:wght@700&display=swap"
+    />
+
+    <!-- reference: https://dev.to/quicksilversel/create-a-darklight-mode-toggle-using-javascript-localstorage-55fd -->
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="site-name">Joyce Chen</a>
+
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☀</span> Dark mode
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="container section">
+        <h1>Projects</h1>
+
+        <div class="filter">
+          <fieldset class="filter-buttons">
+            <legend class="filter-label">Filter projects by category:</legend>
+            <button
+              type="button"
+              class="filter-button"
+              data-filter="All"
+              aria-pressed="true"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              class="filter-button"
+              data-filter="UX Research"
+              aria-pressed="false"
+            >
+              UX Research
+            </button>
+            <button
+              type="button"
+              class="filter-button"
+              data-filter="Accessibility"
+              aria-pressed="false"
+            >
+              Accessibility
+            </button>
+            <button
+              type="button"
+              class="filter-button"
+              data-filter="Data Analytics"
+              aria-pressed="false"
+            >
+              Data Analytics
+            </button>
+            <button
+              type="button"
+              class="filter-button"
+              data-filter="Web Development"
+              aria-pressed="false"
+            >
+              Web Development
+            </button>
+          </fieldset>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="Accessibility">
+            <img src="images/pic1.png" alt="accessibility project" class="project-card-image" />
+            <div class="project-card-body">
+              <p class="tag">Accessibility</p>
+              <h2 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >Accessibility Project</a
+                >
+              </h2>
+              <p>
+                Accessibility project Accessibility project Accessibility
+                project
+              </p>
+            </div>
+          </article>
+          <article class="project-card" data-category="UX Research">
+            <img src="images/pic2.png" alt="UX project" class="project-card-image" />
+            <div class="project-card-body">
+              <p class="tag">UX Research</p>
+              <h2 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >UX Research Project</a
+                >
+              </h3>
+              <p>UX research project UX research project UX research project</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="Data Analytics">
+            <img src="images/pic3.png" alt="Data analytics project" class="project-card-image" />
+            <div class="project-card-body">
+              <p class="tag">Data Analytics</p>
+              <h2 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >Data Analytics Project</a
+                >
+              </h3>
+              <p>
+                Data analytics project Data analytics project Data analytics
+                project
+              </p>
+            </div>
+          </article>
+          <article class="project-card" data-category="UX Research">
+            <img src="images/pic4.png" alt="UX project" class="project-card-image" />
+            <div class="project-card-body">
+              <p class="tag">UX Research</p>
+              <h2 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >UX Research Project</a
+                >
+              </h3>
+              <p>UX research project UX research project UX research project</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="Web Development">
+            <img src="images/pic5.png" alt="Web development project" class="project-card-image" />
+            <div class="project-card-body">
+              <p class="tag">Web Development</p>
+              <h2 class="project-card-title">
+                <a href="case-study.html" class="card-link"
+                  >Accessible Portfolio Website</a
+                >
+              </h2>
+              <p>
+                This site: a responsive, multi-page portfolio built with HTML,
+                CSS, and JavaScript, tested with VoiceOver and a keyboard.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Joyce Chen</p>
+        <ul class="footer-links">
+          <li><a href="mailto:tzyun@umich.edu">Email</a></li>
+          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          <li><a href="https://github.com/">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <div class="cursor" aria-hidden="true">
+      <img class="cursor-shape" src="images/star.svg" alt="" />
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
