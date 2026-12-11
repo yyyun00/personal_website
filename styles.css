@@ -1,3 +1,4 @@
+/* reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties */
 :root {
   --font-body: "DM Sans", system-ui, sans-serif;
   --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
@@ -283,6 +284,9 @@ a {
   animation-delay: 1.6s;
 }
 
+/* reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@keyframes */
+/* reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation */
+/* reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using */
 @keyframes float {
   0%,
   100% {
@@ -613,6 +617,8 @@ a {
   }
 }
 
+/* reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motions */
+/* reference: https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
